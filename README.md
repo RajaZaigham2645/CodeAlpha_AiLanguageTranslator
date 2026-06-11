@@ -11,9 +11,6 @@
 
 **A stunning, dark-themed translation tool with glowing UI effects, supporting 100+ languages, text-to-speech, and one-click copy functionality.**
 
-[Live Demo](#) • [Report Bug](#) • [Request Feature](#)
-
-![Nebula Translate Preview](https://via.placeholder.com/800x400?text=Nebula+Translate+Preview)
 
 </div>
 
@@ -36,19 +33,11 @@
 
 ---
 
-## 🚀 Live Demo
 
-Check out the live demo: [Nebula Translate](https://RajaZaigham2645.github.io/nebula-translate)
 
 ---
 
-## 📸 Screenshots
 
-### Desktop View
-![Desktop Screenshot](https://via.placeholder.com/800x450?text=Desktop+View)
-
-### Mobile View
-![Mobile Screenshot](https://via.placeholder.com/400x600?text=Mobile+View)
 
 ---
 
